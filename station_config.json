@@ -1,0 +1,16 @@
+{
+  "folder": "campo_azul",
+  "station_id": 195232,
+  "station_uuid": "7ee3725b-7f71-4997-b352-dcce9d22038e",
+  "name": "Campo Azul",
+  "short_name": "GL12 Campo Azul",
+  "city": "Esteco",
+  "province": "Salta",
+  "location_label": "Esteco, Metán, Salta",
+  "latitude": -25.439577,
+  "longitude": -64.85428,
+  "elevation_m": 693,
+  "model": "Davis Vantage Pro2 (WeatherLink Live)",
+  "gateway_type": "WeatherLink Live",
+  "weatherlink_url": "https://www.weatherlink.com/browse/7ee3725b-7f71-4997-b352-dcce9d22038e"
+}
