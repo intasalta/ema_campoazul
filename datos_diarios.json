@@ -1021,17 +1021,17 @@
     "hum_media": 80.3,
     "hum_max": 82.7,
     "hum_min": 78.9,
-    "presion_med": 1015.1,
+    "presion_med": 1015.0,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 0.0,
     "et_mm": 0.03,
-    "viento_med": 5.3,
+    "viento_med": 5.0,
     "rafaga_max": 14.5,
     "hora_rafaga": "01:15",
     "dir_dom": "SW",
     "grados_calor": 0.0,
     "grados_frio": 0.2,
-    "registros": 10
+    "registros": 11
   }
 ]
