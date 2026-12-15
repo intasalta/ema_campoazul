@@ -1019,19 +1019,19 @@
     "temp_min": 18.8,
     "hora_min": "09:15",
     "hum_media": 80.4,
-    "hum_max": 83.4,
+    "hum_max": 83.5,
     "hum_min": 76.1,
     "presion_med": 1015.9,
     "lluvia_mm": 0.2,
     "lluvia_max_intensidad": 0.2,
-    "rad_solar_max": 220,
+    "rad_solar_max": 295,
     "et_mm": 0.15,
     "viento_med": 4.2,
     "rafaga_max": 17.7,
     "hora_rafaga": "03:45",
-    "dir_dom": "SW",
+    "dir_dom": "SSW",
     "grados_calor": 0.0,
     "grados_frio": 0.5,
-    "registros": 40
+    "registros": 41
   }
 ]
