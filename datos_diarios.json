@@ -1013,7 +1013,7 @@
   },
   {
     "fecha": "2026-12-15",
-    "temp_media": 21.6,
+    "temp_media": 21.5,
     "temp_max": 28.8,
     "hora_max": "16:45",
     "temp_min": 18.8,
@@ -1032,6 +1032,6 @@
     "dir_dom": "W",
     "grados_calor": 0.0,
     "grados_frio": 3.3,
-    "registros": 96
+    "registros": 97
   }
 ]
