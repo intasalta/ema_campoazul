@@ -1105,7 +1105,7 @@
   },
   {
     "fecha": "2026-12-19",
-    "temp_media": 22.8,
+    "temp_media": 22.9,
     "temp_max": 28.1,
     "hora_max": "14:30",
     "temp_min": 20.2,
@@ -1123,7 +1123,7 @@
     "hora_rafaga": "16:00",
     "dir_dom": "SSE",
     "grados_calor": 0.0,
-    "grados_frio": 3.4,
-    "registros": 72
+    "grados_frio": 3.5,
+    "registros": 73
   }
 ]
