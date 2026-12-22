@@ -1177,12 +1177,12 @@
     "temp_media": 28.7,
     "temp_max": 31.4,
     "hora_max": "00:15",
-    "temp_min": 26.9,
-    "hora_min": "04:00",
-    "hum_media": 71.3,
-    "hum_max": 77.6,
+    "temp_min": 26.6,
+    "hora_min": "05:15",
+    "hum_media": 71.7,
+    "hum_max": 78.6,
     "hum_min": 61.6,
-    "presion_med": 1004.2,
+    "presion_med": 1004.1,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 0.0,
@@ -1192,7 +1192,7 @@
     "hora_rafaga": "00:15",
     "dir_dom": "NNW",
     "grados_calor": 0.0,
-    "grados_frio": 2.4,
-    "registros": 21
+    "grados_frio": 2.5,
+    "registros": 22
   }
 ]
