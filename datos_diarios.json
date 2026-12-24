@@ -1210,12 +1210,12 @@
     "lluvia_max_intensidad": 822.8,
     "rad_solar_max": 1027,
     "et_mm": 9.32,
-    "viento_med": 12.9,
+    "viento_med": 12.7,
     "rafaga_max": 48.3,
     "hora_rafaga": "10:30",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 16.2,
-    "registros": 94
+    "grados_frio": 16.4,
+    "registros": 95
   }
 ]
