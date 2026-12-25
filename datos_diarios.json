@@ -1248,20 +1248,20 @@
     "hora_max": "00:15",
     "temp_min": 22.7,
     "hora_min": "01:15",
-    "hum_media": 79.8,
+    "hum_media": 79.9,
     "hum_max": 84,
     "hum_min": 63,
-    "presion_med": 1006.8,
+    "presion_med": 1006.7,
     "lluvia_mm": 30.6,
     "lluvia_max_intensidad": 117.6,
-    "rad_solar_max": 30,
+    "rad_solar_max": 51,
     "et_mm": 0.23,
-    "viento_med": 12.5,
+    "viento_med": 12.4,
     "rafaga_max": 54.7,
     "hora_rafaga": "01:45",
     "dir_dom": "W",
     "grados_calor": 0.0,
-    "grados_frio": 2.0,
-    "registros": 30
+    "grados_frio": 2.1,
+    "registros": 31
   }
 ]
