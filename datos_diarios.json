@@ -1300,7 +1300,7 @@
     "presion_med": 1019.0,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 81,
+    "rad_solar_max": 105,
     "et_mm": 0.03,
     "viento_med": 5.5,
     "rafaga_max": 12.9,
@@ -1308,6 +1308,6 @@
     "dir_dom": "W",
     "grados_calor": 0.4,
     "grados_frio": 0.0,
-    "registros": 34
+    "registros": 35
   }
 ]
