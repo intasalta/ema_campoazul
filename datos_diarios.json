@@ -1323,14 +1323,14 @@
     "presion_med": 1015.1,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 9,
+    "rad_solar_max": 23,
     "et_mm": 0.03,
-    "viento_med": 3.4,
+    "viento_med": 3.3,
     "rafaga_max": 12.9,
     "hora_rafaga": "01:00",
     "dir_dom": "W",
     "grados_calor": 0.0,
     "grados_frio": 0.6,
-    "registros": 29
+    "registros": 30
   }
 ]
