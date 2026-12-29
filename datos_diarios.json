@@ -1349,11 +1349,11 @@
     "rad_solar_max": 1104,
     "et_mm": 5.59,
     "viento_med": 6.5,
-    "rafaga_max": 32.2,
-    "hora_rafaga": "17:15",
+    "rafaga_max": 35.4,
+    "hora_rafaga": "18:15",
     "dir_dom": "N",
     "grados_calor": 0.0,
-    "grados_frio": 6.8,
-    "registros": 74
+    "grados_frio": 7.0,
+    "registros": 75
   }
 ]
