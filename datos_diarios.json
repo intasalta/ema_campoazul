@@ -1381,7 +1381,7 @@
   },
   {
     "fecha": "2026-12-31",
-    "temp_media": 19.3,
+    "temp_media": 19.2,
     "temp_max": 22.6,
     "hora_max": "00:00",
     "temp_min": 17.0,
@@ -1400,6 +1400,6 @@
     "dir_dom": "S",
     "grados_calor": 0.2,
     "grados_frio": 0.6,
-    "registros": 42
+    "registros": 43
   }
 ]
