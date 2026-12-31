@@ -1381,12 +1381,12 @@
   },
   {
     "fecha": "2026-12-31",
-    "temp_media": 21.5,
+    "temp_media": 21.4,
     "temp_max": 22.5,
     "hora_max": "00:15",
-    "temp_min": 20.3,
-    "hora_min": "03:00",
-    "hum_media": 81.1,
+    "temp_min": 20.1,
+    "hora_min": "03:15",
+    "hum_media": 81.3,
     "hum_max": 85.6,
     "hum_min": 74.9,
     "presion_med": 1021.6,
@@ -1400,6 +1400,6 @@
     "dir_dom": "WSW",
     "grados_calor": 0.0,
     "grados_frio": 0.5,
-    "registros": 13
+    "registros": 14
   }
 ]
