@@ -1415,14 +1415,14 @@
     "presion_med": 1018.1,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 151,
+    "rad_solar_max": 316,
     "et_mm": 0.08,
-    "viento_med": 3.5,
+    "viento_med": 3.4,
     "rafaga_max": 17.7,
     "hora_rafaga": "02:30",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
     "grados_frio": 1.2,
-    "registros": 36
+    "registros": 37
   }
 ]
