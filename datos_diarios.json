@@ -1404,15 +1404,15 @@
   },
   {
     "fecha": "2027-01-01",
-    "temp_media": 23.5,
+    "temp_media": 23.6,
     "temp_max": 29.3,
     "hora_max": "14:45",
     "temp_min": 20.2,
     "hora_min": "06:45",
-    "hum_media": 73.0,
+    "hum_media": 72.9,
     "hum_max": 83.9,
     "hum_min": 54.6,
-    "presion_med": 1018.2,
+    "presion_med": 1018.1,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1413,
@@ -1420,9 +1420,9 @@
     "viento_med": 5.1,
     "rafaga_max": 25.7,
     "hora_rafaga": "13:00",
-    "dir_dom": "NNE",
+    "dir_dom": "N",
     "grados_calor": 0.0,
-    "grados_frio": 4.0,
-    "registros": 72
+    "grados_frio": 4.1,
+    "registros": 73
   }
 ]
