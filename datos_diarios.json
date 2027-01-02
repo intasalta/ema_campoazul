@@ -1438,14 +1438,14 @@
     "presion_med": 1018.3,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 163,
+    "rad_solar_max": 209,
     "et_mm": 0.15,
-    "viento_med": 5.3,
+    "viento_med": 5.2,
     "rafaga_max": 22.5,
     "hora_rafaga": "01:15",
     "dir_dom": "WSW",
     "grados_calor": 0.0,
     "grados_frio": 1.6,
-    "registros": 36
+    "registros": 37
   }
 ]
