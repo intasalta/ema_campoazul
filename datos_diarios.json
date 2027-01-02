@@ -1429,16 +1429,16 @@
     "fecha": "2027-01-02",
     "temp_media": 22.7,
     "temp_max": 26.3,
-    "hora_max": "10:30",
+    "hora_max": "10:45",
     "temp_min": 20.8,
     "hora_min": "05:00",
-    "hum_media": 78.7,
+    "hum_media": 78.4,
     "hum_max": 85.5,
-    "hum_min": 65.6,
-    "presion_med": 1018.3,
+    "hum_min": 64.7,
+    "presion_med": 1018.2,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 710,
+    "rad_solar_max": 807,
     "et_mm": 0.58,
     "viento_med": 4.8,
     "rafaga_max": 22.5,
@@ -1446,6 +1446,6 @@
     "dir_dom": "WSW",
     "grados_calor": 0.0,
     "grados_frio": 2.1,
-    "registros": 44
+    "registros": 45
   }
 ]
